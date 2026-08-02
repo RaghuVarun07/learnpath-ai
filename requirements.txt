@@ -1,7 +1,7 @@
 streamlit==1.32.0
 langchain==0.1.16
 langchain-community==0.0.36
-faiss-cpu==1.8.0
+faiss-cpu
 sentence-transformers==2.7.0
 scikit-learn==1.4.2
 pandas==2.2.2
@@ -14,4 +14,3 @@ requests==2.31.0
 beautifulsoup4==4.12.3
 groq
 pymupdf
-torch==2.2.0+cpu --find-links https://download.pytorch.org/whl/torch_stable.html
