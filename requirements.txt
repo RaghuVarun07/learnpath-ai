@@ -1,0 +1,17 @@
+streamlit==1.32.0
+langchain==0.1.16
+langchain-community==0.0.36
+faiss-cpu==1.8.0
+sentence-transformers==2.7.0
+scikit-learn==1.4.2
+pandas==2.2.2
+numpy==1.26.4
+plotly==5.20.0
+google-generativeai==0.4.1
+python-dotenv==1.0.1
+bcrypt==4.1.2
+requests==2.31.0
+beautifulsoup4==4.12.3
+groq
+pymupdf
+torch==2.2.0+cpu --find-links https://download.pytorch.org/whl/torch_stable.html

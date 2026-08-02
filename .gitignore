@@ -1,0 +1,17 @@
+venv/
+__pycache__/
+*.pkl
+*.bin
+*.db
+.env
+data/faiss_index.bin
+data/courses_df.pkl
+data/users.db
+models/kmeans_model.pkl
+*.pyc
+.DS_Store
+*.egg-info/
+.idea/
+.vscode/
+dist/
+build/

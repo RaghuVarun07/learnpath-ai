@@ -1,0 +1,51 @@
+id,title,platform,level,domain,skills,duration,url,description
+1,Python for Everybody,Coursera,Beginner,Python,"python,programming,basics",30hrs,https://coursera.org,Learn Python programming from scratch with hands-on projects
+2,Data Analysis with Python,Coursera,Intermediate,Data Analysis,"pandas,numpy,data cleaning,EDA",25hrs,https://coursera.org,Master data analysis using Python libraries
+3,SQL for Data Science,Coursera,Beginner,SQL,"sql,queries,joins,aggregations",20hrs,https://coursera.org,Learn SQL from basics to advanced queries
+4,Machine Learning Specialization,Coursera,Intermediate,ML,"regression,classification,neural networks,sklearn",60hrs,https://coursera.org,Andrew Ngs famous ML course
+5,Deep Learning Specialization,Coursera,Advanced,Deep Learning,"pytorch,cnn,rnn,transformers",80hrs,https://coursera.org,Master deep learning with PyTorch
+6,Power BI for Beginners,Udemy,Beginner,Data Visualization,"power bi,dax,dashboards",15hrs,https://udemy.com,Build professional dashboards with Power BI
+7,Statistics for Data Science,Udemy,Beginner,Statistics,"statistics,probability,hypothesis testing",20hrs,https://udemy.com,Learn statistics concepts for data science
+8,LangChain for LLM Apps,Udemy,Intermediate,GenAI,"langchain,llm,rag,openai",25hrs,https://udemy.com,Build LLM-powered applications with LangChain
+9,NLP with Transformers,HuggingFace,Advanced,NLP,"transformers,bert,nlp,huggingface",40hrs,https://huggingface.co,Master NLP using HuggingFace Transformers
+10,MLOps Fundamentals,Coursera,Intermediate,MLOps,"mlflow,docker,fastapi,deployment",35hrs,https://coursera.org,Deploy and manage ML models in production
+11,Tableau for Data Analysts,Udemy,Beginner,Data Visualization,"tableau,charts,storytelling",12hrs,https://udemy.com,Create stunning visualizations with Tableau
+12,Feature Engineering for ML,Udemy,Intermediate,ML,"feature engineering,encoding,scaling",18hrs,https://udemy.com,Master feature engineering for better ML models
+13,Prompt Engineering Guide,DeepLearning.AI,Beginner,GenAI,"prompt engineering,chatgpt,llm",8hrs,https://deeplearning.ai,Learn prompt engineering for LLMs
+14,Vector Databases and Embeddings,DeepLearning.AI,Intermediate,GenAI,"embeddings,faiss,chromadb,vector search",10hrs,https://deeplearning.ai,Learn vector databases for AI applications
+15,AWS for ML Engineers,Coursera,Intermediate,Cloud,"aws,sagemaker,s3,ec2",30hrs,https://coursera.org,Deploy ML models on AWS cloud
+16,Excel for Data Analysis,Udemy,Beginner,Excel,"excel,pivot tables,vlookup",10hrs,https://udemy.com,Master Excel for data analysis tasks
+17,Tableau Advanced,Udemy,Advanced,Data Visualization,"tableau,advanced charts,calculations",20hrs,https://udemy.com,Advanced Tableau techniques for analysts
+18,Python for Data Science,DataCamp,Beginner,Python,"python,pandas,numpy,matplotlib",20hrs,https://datacamp.com,Complete Python for data science beginners
+19,Natural Language Processing,Coursera,Advanced,NLP,"nlp,text classification,sentiment analysis",45hrs,https://coursera.org,Complete NLP course with real projects
+20,Docker for Data Scientists,Udemy,Intermediate,MLOps,"docker,containers,deployment",15hrs,https://udemy.com,Learn Docker for ML model deployment
+21,Data Engineering with Python,Coursera,Intermediate,Data Engineering,"airflow,spark,kafka,pipeline",40hrs,https://coursera.org,Build production data pipelines
+22,Apache Spark for Big Data,Udemy,Advanced,Data Engineering,"spark,pyspark,big data,hadoop",35hrs,https://udemy.com,Master Apache Spark for big data processing
+23,Business Analytics Fundamentals,Coursera,Beginner,Business Analysis,"business analysis,excel,sql,reporting",25hrs,https://coursera.org,Learn business analytics from scratch
+24,Computer Vision with OpenCV,Udemy,Intermediate,Computer Vision,"opencv,image processing,cnn,object detection",30hrs,https://udemy.com,Master computer vision with Python
+25,FastAPI for ML Deployment,Udemy,Intermediate,MLOps,"fastapi,rest api,deployment,python",15hrs,https://udemy.com,Deploy ML models as REST APIs using FastAPI
+26,Kubernetes for ML,Coursera,Advanced,MLOps,"kubernetes,docker,orchestration,deployment",25hrs,https://coursera.org,Orchestrate ML workloads with Kubernetes
+27,Time Series Analysis,Udemy,Intermediate,ML,"time series,forecasting,arima,lstm",20hrs,https://udemy.com,Master time series forecasting techniques
+28,Recommendation Systems,Coursera,Advanced,ML,"collaborative filtering,content based,matrix factorization",30hrs,https://coursera.org,Build production recommendation systems
+29,Graph Neural Networks,DeepLearning.AI,Advanced,Deep Learning,"gnn,graph networks,pytorch geometric",20hrs,https://deeplearning.ai,Learn graph neural networks from scratch
+30,Reinforcement Learning,Coursera,Advanced,ML,"reinforcement learning,q-learning,policy gradient",40hrs,https://coursera.org,Master reinforcement learning fundamentals
+31,Data Visualization with Python,DataCamp,Beginner,Data Visualization,"matplotlib,seaborn,plotly,visualization",15hrs,https://datacamp.com,Create stunning visualizations with Python
+32,MongoDB for Data Scientists,Udemy,Intermediate,Database,"mongodb,nosql,aggregation,queries",15hrs,https://udemy.com,Master MongoDB for data science projects
+33,Airflow for Data Engineers,Udemy,Intermediate,Data Engineering,"airflow,dag,pipeline,scheduling",20hrs,https://udemy.com,Build and schedule data pipelines with Airflow
+34,GCP for ML Engineers,Coursera,Intermediate,Cloud,"gcp,vertex ai,bigquery,cloud storage",30hrs,https://coursera.org,Build ML solutions on Google Cloud Platform
+35,Azure ML Fundamentals,Microsoft,Beginner,Cloud,"azure,azure ml,cloud,deployment",20hrs,https://learn.microsoft.com,Get started with Azure Machine Learning
+36,Generative AI with LLMs,DeepLearning.AI,Intermediate,GenAI,"llm,fine-tuning,rlhf,generative ai",15hrs,https://deeplearning.ai,Master generative AI with large language models
+37,MLflow for ML Lifecycle,Udemy,Intermediate,MLOps,"mlflow,experiment tracking,model registry",10hrs,https://udemy.com,Track and manage ML experiments with MLflow
+38,Hugging Face Transformers,HuggingFace,Intermediate,NLP,"huggingface,transformers,bert,gpt",25hrs,https://huggingface.co,Master the Hugging Face ecosystem
+39,Object Detection with YOLO,Udemy,Advanced,Computer Vision,"yolo,object detection,opencv,deep learning",20hrs,https://udemy.com,Build real-time object detection systems
+40,Python Django for Backend,Udemy,Intermediate,Web Development,"django,python,rest api,backend",30hrs,https://udemy.com,Build robust backend APIs with Django
+41,Data Warehousing with Snowflake,Udemy,Intermediate,Data Engineering,"snowflake,data warehouse,sql,etl",20hrs,https://udemy.com,Master cloud data warehousing with Snowflake
+42,dbt for Data Engineers,DataCamp,Intermediate,Data Engineering,"dbt,data transformation,sql,analytics",15hrs,https://datacamp.com,Transform data with dbt in modern data stacks
+43,Causal Inference for Data Science,Coursera,Advanced,Data Science,"causal inference,a/b testing,statistics",25hrs,https://coursera.org,Master causal inference and experimentation
+44,LLM Fine-tuning with LoRA,HuggingFace,Advanced,GenAI,"lora,fine-tuning,llm,peft",15hrs,https://huggingface.co,Fine-tune LLMs efficiently with LoRA
+45,Retrieval Augmented Generation,DeepLearning.AI,Intermediate,GenAI,"rag,langchain,vector database,llm",10hrs,https://deeplearning.ai,Build production RAG applications
+46,Business Intelligence with Power BI,Microsoft,Intermediate,Business Analysis,"power bi,dax,business intelligence,reporting",20hrs,https://learn.microsoft.com,Master Power BI for business intelligence
+47,Image Segmentation with PyTorch,Udemy,Advanced,Computer Vision,"segmentation,pytorch,unet,deep learning",25hrs,https://udemy.com,Master image segmentation techniques
+48,Kafka for Real-time Pipelines,Udemy,Advanced,Data Engineering,"kafka,streaming,real-time,pipeline",20hrs,https://udemy.com,Build real-time data pipelines with Kafka
+49,CI/CD for ML Projects,Udemy,Intermediate,MLOps,"ci/cd,github actions,testing,automation",15hrs,https://udemy.com,Automate ML workflows with CI/CD pipelines
+50,Python Flask for APIs,Udemy,Beginner,Web Development,"flask,python,rest api,web development",15hrs,https://udemy.com,Build REST APIs with Python Flask
