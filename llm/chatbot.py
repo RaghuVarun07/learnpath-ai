@@ -24,7 +24,7 @@ Be helpful, encouraging and specific. Keep responses concise and actionable."""
         })
         messages = [{"role": "system", "content": self.system_prompt}] + self.chat_history
         response = self.client.chat.completions.create(
-            model="llama-3.3-70b-versatile",
+            model="openai/gpt-oss-20b",
             messages=messages,
             max_tokens=500
         )

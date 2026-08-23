@@ -16,7 +16,7 @@ def generate_response(prompt, max_tokens=2000):
     """Generate response from Groq (Llama 3)"""
     client = get_groq_client()
     response = client.chat.completions.create(
-        model="llama-3.3-70b-versatile",
+        model="openai/gpt-oss-20b",
         messages=[
             {"role": "user", "content": prompt}
         ],
