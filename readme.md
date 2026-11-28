@@ -60,3 +60,9 @@ Get a free API key at https://console.groq.com
 ```
 streamlit run app.py
 ```
+
+## 📸 Screenshots
+
+![Skill Gap Analysis](skill-gap.png)
+![Dashboard](dashboard.png)
+![Recommendations](recommendations.png)
