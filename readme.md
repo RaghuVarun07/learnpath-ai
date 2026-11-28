@@ -65,4 +65,4 @@ streamlit run app.py
 
 ![Skill Gap Analysis](skill-gap.png)
 ![Dashboard](dashboard.png)
-![Recommendations](recommendations.png)
+![Recommendations](recommendation.png)
