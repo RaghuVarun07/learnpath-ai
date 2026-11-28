@@ -66,3 +66,16 @@ streamlit run app.py
 ![Skill Gap Analysis](skill-gap.png)
 ![Dashboard](dashboard.png)
 ![Recommendations](recommendations.png)
+
+
+## 📊 Data & Method
+
+**Course catalog:** 50 sample courses (`data/courses.csv`) with 9 fields: title, platform, level, domain, skills, duration, URL and description. The catalog was generated with an LLM as sample data for this prototype.
+
+**Learner personas (KMeans):** a skill profile is encoded as a binary vector over 37 skills. KMeans (scikit-learn, k = 5) is trained on 16 hand-written sample profiles and assigns each user to one of five personas: Complete Beginner, Python Learner, Data Analyst Ready, ML Practitioner and GenAI Explorer.
+
+**Skill gap analysis:** compares the user's skills with the required skills for 10 target roles (for example Data Analyst) and shows the result as Plotly bar and radar charts with a completion percentage.
+
+**Recommendations:** course descriptions are embedded with Sentence Transformers and indexed in FAISS. A RAG pipeline (LangChain + Llama 3.3 70B via Groq) builds a personalized 4-week learning path.
+
+**Limitations:** the clustering uses a small synthetic training set and the catalog is sample data. Next steps are real learner data and a larger verified course catalog.
