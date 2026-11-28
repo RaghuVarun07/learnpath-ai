@@ -32,7 +32,7 @@ A full-stack AI web application that creates personalized learning paths using M
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/YourUsername/learnpath-ai.git
+git clone https://github.com/RaghuVarun07/learnpath-ai.git
 cd learnpath-ai
 ```
 
@@ -50,3 +50,13 @@ pip install torch==2.2.0+cpu --index-url https://download.pytorch.org/whl/cpu
 ```
 
 ### 4. Create .env file
+```
+GROQ_API_KEY=your_groq_api_key_here
+```
+Get a free API key at https://console.groq.com
+
+
+### 5. Run the app
+```
+streamlit run app.py
+```
