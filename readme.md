@@ -4,7 +4,7 @@
 A full-stack AI web application that creates personalized learning paths using ML + GenAI.
 
 ## 🚀 Live Demo
-[Click here to try LearnPath AI](#)
+[Click here to try LearnPath AI]: https://learnpath-ai.streamlit.app/
 
 ## ✨ Features
 - 🤖 AI-powered personalized learning paths
