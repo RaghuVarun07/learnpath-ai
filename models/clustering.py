@@ -55,7 +55,6 @@ def encode_skills(user_skills):
 
 def train_clustering_model():
     """Train KMeans clustering model with sample data"""
-    # Sample training data representing different user types
     training_data = [
         # Complete beginners
         ["python"],
@@ -80,14 +79,22 @@ def train_clustering_model():
         ["python", "sklearn", "langchain", "llm", "docker", "mlflow"],
     ]
 
-    # Encode all training samples
     X = np.array([encode_skills(skills) for skills in training_data])
 
-    # Train KMeans with 5 clusters (5 personas)
     model = KMeans(n_clusters=5, random_state=42, n_init=10)
     model.fit(X)
 
-    # Save model
+    # The persona each training sample was meant to belong to
+    true_personas = [0]*4 + [1]*3 + [2]*3 + [3]*3 + [4]*3
+
+    # Match each cluster to the persona most of its members belong to
+    cluster_to_persona = {}
+    for c in range(5):
+        members = [true_personas[i] for i in range(len(true_personas)) if model.labels_[i] == c]
+        cluster_to_persona[c] = max(set(members), key=members.count) if members else c
+
+    model.cluster_to_persona = cluster_to_persona
+
     os.makedirs("models", exist_ok=True)
     with open("models/kmeans_model.pkl", "wb") as f:
         pickle.dump(model, f)
@@ -110,8 +117,7 @@ def get_user_persona(user_skills):
 
     # Predict cluster
     cluster = model.predict(skill_vector)[0]
-    persona = PERSONAS[cluster]
-
+    persona = PERSONAS[model.cluster_to_persona[cluster]]
     return {
         "cluster": int(cluster),
         "persona_name": persona["name"],
